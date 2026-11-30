@@ -1,0 +1,44 @@
+.dog-card {
+    background: white;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dog-card h2 {
+    margin-top: 0;
+    color: #2563eb;
+    font-size: 21px;
+}
+
+.dog-card dl {
+    margin: 0;
+}
+
+.dog-card dl div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.dog-card dl div:last-child {
+    border-bottom: none;
+}
+
+.dog-card dt {
+    color: #64748b;
+}
+
+.dog-card dd {
+    margin: 0;
+    font-weight: bold;
+}

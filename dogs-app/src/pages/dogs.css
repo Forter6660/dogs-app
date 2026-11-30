@@ -1,0 +1,32 @@
+.dogs-page h1 {
+    margin-bottom: 10px;
+}
+
+.dogs-search {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    margin: 20px 0 30px;
+    background: white;
+}
+
+.dogs-search:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.dogs-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.no-results {
+    color: #64748b;
+    font-size: 17px;
+    padding: 20px 0;
+}

@@ -1,0 +1,147 @@
+
+    
+  
+{
+"dog_breeds": [
+    {
+      "id": 1,
+      "breed_name": "Labrador Retriever",
+      "adult_weight_kg": 32,
+      "estimated_purchase_price_pln": 6500,
+      "description": "Towarzyski, łagodny i chętny do współpracy pies rodzinny. Lubi aktywność, aportowanie i kontakt z ludźmi."
+    },
+    {
+      "id": 2,
+      "breed_name": "Chihuahua",
+      "adult_weight_kg": 2.5,
+      "estimated_purchase_price_pln": 5000,
+      "description": "Bardzo mały, czujny i przywiązany do opiekuna pies. Mimo niewielkich rozmiarów bywa odważny i energiczny."
+    },
+    {
+      "id": 3,
+      "breed_name": "Owczarek niemiecki",
+      "adult_weight_kg": 32,
+      "estimated_purchase_price_pln": 6000,
+      "description": "Pies inteligentny, lojalny i wszechstronny. Potrzebuje szkolenia, zajęcia umysłowego oraz regularnego ruchu."
+    },
+    {
+      "id": 4,
+      "breed_name": "Golden Retriever",
+      "adult_weight_kg": 30,
+      "estimated_purchase_price_pln": 7000,
+      "description": "Przyjazny i cierpliwy pies, często dobrze odnajdujący się w rodzinach. Lubi zabawy, wodę i aktywność na świeżym powietrzu."
+    },
+    {
+      "id": 5,
+      "breed_name": "Bulldog francuski",
+      "adult_weight_kg": 11,
+      "estimated_purchase_price_pln": 8000,
+      "description": "Kompaktowy, kontaktowy pies do towarzystwa. Ze względu na budowę kufy może mieć problemy z oddychaniem i źle znosić upały."
+    },
+    {
+      "id": 6,
+      "breed_name": "Beagle",
+      "adult_weight_kg": 12,
+      "estimated_purchase_price_pln": 5500,
+      "description": "Wesoły, ciekawski pies gończy o silnym węchu. Lubi spacery i tropienie, a podczas pracy nosem może być uparty."
+    },
+    {
+      "id": 7,
+      "breed_name": "Pudel średni",
+      "adult_weight_kg": 12,
+      "estimated_purchase_price_pln": 6500,
+      "description": "Bystra, aktywna i łatwa do szkolenia rasa. Kędzierzawa sierść wymaga regularnej pielęgnacji i strzyżenia."
+    },
+    {
+      "id": 8,
+      "breed_name": "Yorkshire Terrier",
+      "adult_weight_kg": 3,
+      "estimated_purchase_price_pln": 5500,
+      "description": "Mały, żywy i odważny terier. Jest mocno przywiązany do opiekunów, a jego długa sierść wymaga pielęgnacji."
+    },
+    {
+      "id": 9,
+      "breed_name": "Siberian Husky",
+      "adult_weight_kg": 23,
+      "estimated_purchase_price_pln": 6500,
+      "description": "Wytrzymały, energiczny pies zaprzęgowy. Potrzebuje dużej dawki ruchu, zajęć i bezpiecznego zabezpieczenia terenu."
+    },
+    {
+      "id": 10,
+      "breed_name": "Border Collie",
+      "adult_weight_kg": 18,
+      "estimated_purchase_price_pln": 7000,
+      "description": "Wyjątkowo inteligentny i pracowity pies pasterski. Najlepiej czuje się, gdy ma regularne zadania i aktywność umysłową."
+    },
+    {
+      "id": 11,
+      "breed_name": "Cocker Spaniel angielski",
+      "adult_weight_kg": 14,
+      "estimated_purchase_price_pln": 6000,
+      "description": "Radosny, czuły i energiczny pies myśliwski. Potrzebuje spacerów oraz systematycznej pielęgnacji uszu i sierści."
+    },
+    {
+      "id": 12,
+      "breed_name": "Jamnik",
+      "adult_weight_kg": 8,
+      "estimated_purchase_price_pln": 5000,
+      "description": "Odważny, ciekawski pies o wydłużonej sylwetce. Lubi węszenie, a ze względu na budowę wymaga troski o kręgosłup."
+    },
+    {
+      "id": 13,
+      "breed_name": "Rottweiler",
+      "adult_weight_kg": 45,
+      "estimated_purchase_price_pln": 7000,
+      "description": "Silny, pewny siebie i oddany pies. Wymaga odpowiedzialnego prowadzenia, wczesnej socjalizacji i konsekwentnego szkolenia."
+    },
+    {
+      "id": 14,
+      "breed_name": "Shih Tzu",
+      "adult_weight_kg": 6,
+      "estimated_purchase_price_pln": 6000,
+      "description": "Spokojny, przyjazny pies do towarzystwa. Jego długa sierść wymaga częstego czesania i regularnej pielęgnacji."
+    },
+    {
+      "id": 15,
+      "breed_name": "Bokser",
+      "adult_weight_kg": 28,
+      "estimated_purchase_price_pln": 6500,
+      "description": "Wesoły, energiczny i przywiązany do rodziny pies. Potrzebuje ruchu i kontaktu z ludźmi; może być wrażliwy na wysokie temperatury."
+    },
+    {
+      "id": 16,
+      "breed_name": "Cavalier King Charles Spaniel",
+      "adult_weight_kg": 7,
+      "estimated_purchase_price_pln": 7500,
+      "description": "Łagodny, serdeczny i towarzyski pies. Przy wyborze hodowli szczególnie ważne są badania zdrowotne rodziców."
+    },
+    {
+      "id": 17,
+      "breed_name": "Akita inu",
+      "adult_weight_kg": 32,
+      "estimated_purchase_price_pln": 8000,
+      "description": "Niezależny, spokojny i lojalny pies o silnym charakterze. Wymaga doświadczonego, cierpliwego prowadzenia i dobrej socjalizacji."
+    },
+    {
+      "id": 18,
+      "breed_name": "Bichon frise",
+      "adult_weight_kg": 5,
+      "estimated_purchase_price_pln": 6500,
+      "description": "Pogodny, niewielki pies do towarzystwa. Zwykle lubi ludzi, a jego puszysta sierść wymaga regularnego czesania i strzyżenia."
+    },
+    {
+      "id": 19,
+      "breed_name": "Dog niemiecki",
+      "adult_weight_kg": 65,
+      "estimated_purchase_price_pln": 7500,
+      "description": "Bardzo duży, często łagodny i spokojny pies. Potrzebuje przestrzeni, rozsądnego ruchu i opieki uwzględniającej potrzeby ras olbrzymich."
+    },
+    {
+      "id": 20,
+      "breed_name": "Shiba inu",
+      "adult_weight_kg": 9,
+      "estimated_purchase_price_pln": 7500,
+      "description": "Czysty, czujny i niezależny pies w typie szpica. Bywa samodzielny, dlatego ważne są cierpliwe szkolenie i bezpieczne spacery."
+    }
+  ]
+}
