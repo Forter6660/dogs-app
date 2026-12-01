@@ -45,24 +45,22 @@ export const Dogs = () => {
                 return sortedList.sort((a, b) =>
                     a.breed_name.localeCompare(b.breed_name, 'pl')
                 );
-
+            case SortOrderType.DESC:
+                return sortedList.sort((a, b) =>
+                    b.breed_name.localeCompare(a.breed_name, 'pl')
+                );
             case SortOrderType.PRICE_ASC:
                 return sortedList.sort(
                     (a, b) =>
                         a.estimated_purchase_price_pln -
                         b.estimated_purchase_price_pln
                 );
-
             case SortOrderType.PRICE_DESC:
                 return sortedList.sort(
                     (a, b) =>
                         b.estimated_purchase_price_pln -
                         a.estimated_purchase_price_pln
                 );
-
-            case SortOrderType.ASC:
-            default:
-                return sortedList;
         }
     };
 
@@ -82,10 +80,7 @@ export const Dogs = () => {
 
             <select
                 value={sortOrder}
-                onChange={(event) =>
-                    setSortOrder(event.target.value as SortOrderType)
-                }
-            >
+                onChange={(event) => setSortOrder(event.target.value as SortOrderType)}>
                 {Object.values(SortOrderType).map((order) => (
                     <option key={order} value={order}>
                         {order}
@@ -95,10 +90,7 @@ export const Dogs = () => {
 
             <select
                 value={dogSize}
-                onChange={(event) =>
-                    setDogSize(event.target.value as DogSizeType)
-                }
-            >
+                onChange={(event) => setDogSize(event.target.value as DogSizeType)}>
                 {Object.values(DogSizeType).map((size) => (
                     <option key={size} value={size}>
                         {size}
@@ -108,9 +100,7 @@ export const Dogs = () => {
 
             {sortedDogs.length > 0 ? (
                 <section className="dogs-list">
-                    {sortedDogs.map((dog) => (
-                        <DogCard key={dog.id} dog={dog} />
-                    ))}
+                    {sortedDogs.map((dog) => (<DogCard key={dog.id} dog={dog} />))}
                 </section>
             ) : (
                 <p className="no-results">
