@@ -14,29 +14,20 @@ export const Dogs = () => {
     const [sortOrder, setSortOrder] = useState<SortOrderType>(
         SortOrderType.ASC
     );
-    const [dogSize, setDogSize] = useState<DogSizeType>(
-        DogSizeType.ALL
-    );
+    const [dogSize, setDogSize] = useState<DogSizeType>(DogSizeType.ALL);
 
     const filteredDogs = dogs.filter((dog) => {
         const matchesSearch = dog.breed_name
-            .toLowerCase()
-            .includes(searchT.trim().toLowerCase());
-
+            .toLowerCase().includes(searchT.trim().toLowerCase());
         const matchesSize =
             dogSize === DogSizeType.ALL ||
-            (dogSize === DogSizeType.SMALL &&
-                dog.adult_weight_kg <= 5) ||
-            (dogSize === DogSizeType.MEDIUM &&
-                dog.adult_weight_kg > 5 &&
-                dog.adult_weight_kg <= 10) ||
-            (dogSize === DogSizeType.LARGE &&
-                dog.adult_weight_kg > 10);
+            (dogSize === DogSizeType.SMALL && dog.adult_weight_kg <= 5) ||
+            (dogSize === DogSizeType.MEDIUM && dog.adult_weight_kg > 5 && dog.adult_weight_kg <= 10) ||
+            (dogSize === DogSizeType.LARGE && dog.adult_weight_kg > 10);
 
         return matchesSearch && matchesSize;
     });
 
-    // Sortowanie
     const getSortedDogs = (list: Dog[]) => {
         const sortedList = [...list];
 
